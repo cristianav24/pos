@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# SoftPOS: pasar la ruta como query string (index.php?/...) para compatibilidad
+# con Apache + fcgid/PHP-CGI (evita "No input file specified" con PATH_INFO).
+RewriteRule ^(.*)$ index.php?/$1 [L,QSA]

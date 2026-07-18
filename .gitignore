@@ -1,0 +1,27 @@
+# --- Redundante / demasiado grande para GitHub ---
+source_code.zip
+
+# --- Runtime de CodeIgniter (no debe versionarse) ---
+source_code/source_code/application/logs/*
+!source_code/source_code/application/logs/index.html
+source_code/source_code/application/cache/*
+!source_code/source_code/application/cache/index.html
+source_code/source_code/application/cache/.htaccess
+
+# Sesiones / archivos temporales de PHP
+**/ci_session*
+**/sess_*
+
+# --- Config del servidor que generé para Apache local (opcional) ---
+# (se queda en Laragon, no en el repo)
+
+# --- SO / editores ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# --- Router solo para el servidor embebido php -S (Apache no lo usa) ---
+# source_code/source_code/router.php

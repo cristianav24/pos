@@ -1,0 +1,11 @@
+1. Create and Import Database off_pos.sql
+2. Upload and Unzip script.zip to your hosting
+3. Edit file ../application/config/database.php
+change info your database (name, user name, pass)
+
+Login:
+Email Address: admin@doorsoft.co
+Password: 123456
+
+
+Request: PHP Version >= PHP 8.2
